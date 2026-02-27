@@ -1,0 +1,14 @@
+{
+    "name": "yourorg/cpanelmail",
+    "description": "Nextcloud app to sync users with cPanel email accounts",
+    "type": "nextcloud-application",
+    "license": "AGPL-3.0",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "OCA\\CpanelMail\\": "lib/"
+        }
+    }
+}
